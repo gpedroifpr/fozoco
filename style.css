@@ -1,84 +1,51 @@
-/* Cor verde escura da Fozoco */
+/* Cores Customizadas */
 .bg-custom-teal {
     background-color: #156d70 !important;
 }
 
-/* Banner Principal */
-.hero-section {
-    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
-                url('https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&q=80&w=1470') no-repeat center center;
+.bg-orange {
+    background-color: #e67e22 !important;
+}
+
+/* Ajuste do Carrossel/Banner */
+.hero-content {
     background-size: cover;
-    height: 500px;
+    background-position: center;
+    height: 550px; /* Altura do banner */
+    width: 100%;
 }
 
-/* Estilo para parecer com botões da imagem */
-.btn-light.active {
-    background-color: #f8f9fa;
-    font-weight: bold;
-    border-color: #000 !important;
-}
-
-/* Ajustes na Navbar */
-.nav-link:hover {
-    text-decoration: underline;
-}
-
-/* Badges circulares da lista */
+/* Badges circulares da lista no banner */
 .badge.rounded-pill.border {
-    width: 30px;
-    height: 30px;
+    width: 28px;
+    height: 28px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-}
-/* Efeito leve nas imagens de categoria */
-.category-card img {
-    transition: transform 0.3s ease;
-    filter: brightness(0.9); /* Deixa a imagem um pouco mais escura para o texto branco aparecer */
+    background: transparent;
 }
 
-.category-card:hover img {
+/* Botões de filtro ativos */
+.btn-light.active {
+    background-color: #fff;
+    border-color: #000 !important;
+    font-weight: bold;
+}
+
+/* Estilo das imagens de categoria */
+.position-relative img {
+    transition: transform 0.3s ease;
+}
+
+.position-relative:hover img {
     transform: scale(1.05);
 }
 
-/* Estilo para a lista de benefícios */
-.list-unstyled li {
-    font-size: 1.1rem;
-    color: #444;
+/* Navbar links */
+.nav-link {
+    color: #333 !important;
 }
 
-/* Cor do ícone de check (preto como na imagem) */
-.bi-check2 {
-    font-size: 1.2rem;
-}
-/* Cor laranja do atendimento */
-.bg-orange {
-    background-color: #e67e22;
-}
-
-/* Cor verde mais escura para a barra final */
-.bg-dark-teal {
-    background-color: #0f5254;
-}
-
-/* Estilo dos links do rodapé */
-.footer-links li {
-    margin-bottom: 8px;
-}
-
-.footer-links a {
-    color: #fff;
-    text-decoration: none;
-    font-size: 0.9rem;
-    opacity: 0.9;
-}
-
-.footer-links a:hover {
+.nav-link:hover {
     text-decoration: underline;
-    opacity: 1;
-}
-
-/* Cor do ícone de benefícios */
-.text-teal {
-    color: #156d70;
 }
